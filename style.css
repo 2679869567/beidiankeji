@@ -1,0 +1,174 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    background-color: #00a7d0;
+    height: 80px;
+    width: 100%;
+    position: fixed;
+}
+
+
+
+    header h1 {
+        color: white;
+        position: absolute;
+        left: 200px;
+        top: 0;
+        line-height: 80px;
+        background-image: url(images/logo.png);
+        background-repeat: no-repeat;
+        background-position: center;
+        width: 210px;
+        text-indent: -9999px;
+    }
+
+    header ul {
+        position: absolute;
+        right: 12vw;
+        top: 0;
+        line-height: 80px;
+    }
+    header li {
+        display: initial;
+        margin-right: 4vw;
+    }
+
+    header a {
+        text-decoration: none;
+        color:white;
+        font-size:20px;
+    }
+
+        header a:hover {
+            text-decoration: underline;
+        }
+.news {
+    background-color: antiquewhite;
+    color: #00a7d0;
+    height: 95vh;
+    background-image: url(images/beijing1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.news h2{
+    font-size:120px;
+}
+.news p{
+    font-size:30px;
+    margin:15px 0;
+}
+.youshi{
+    background-color:#00a7d0;
+    color:white;
+    height:250px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:20px;
+    line-height:1.8em;
+}
+.ysb{
+    font-size:30px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    list-style-type:none;
+    padding:0;
+}
+.chanpin{
+    display:flex;
+    background-color:#00a7d0;
+    justify-content:space-between;
+    align-items:center;
+    padding:100px 180px 80px;
+}
+.chanpin div{
+    width:300px;
+}
+.chanpin img{
+    width:100%;
+    border-radius:10px;
+}
+.lianxi{
+    display:flex;
+}
+    .lianxi img {
+        width: 50%;
+        border-radius: 20px;
+    }
+.vx{
+    width:50%;
+    background-color:white;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+.vx h1{
+    font-size:30px;
+    margin-bottom:20px;
+}
+footer{
+    background-color:#00a7d0;
+    color:#b7b7b7;
+    height:40px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:14px;
+}
+.mulu{
+    display:none;
+}
+/* 响应式设计语法 */
+@media screen and (max-width:768px){
+    header ul{
+        display:none;
+    }
+    header h1{
+        left:50%;
+        transform:translateX(-50%);
+    }
+    .news h2{
+        font-size:40px;
+    }
+    .mulu{
+        display:block;
+        background-color:transparent;
+        color:white;
+        font-size:35px;
+        position:absolute;
+        top:15px;
+        left:20px;
+        border:none;
+        cursor:pointer;
+    }
+    .lianxi{
+        flex-direction:column;
+    }
+    .lianxi img{
+        width:100%;
+    }
+    .vx{
+        width:100%;
+        padding:40px 0;
+    }
+    .vx h1{
+        font-size:30px;
+    }
+    .chanpin{
+        flex-direction:column;
+        padding:60px 0;
+    }
+    .chanpin div{
+        margin-bottom:30px;
+    }
+}
